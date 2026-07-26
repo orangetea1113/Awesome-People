@@ -1,0 +1,27 @@
+{
+  "fe_unit": "pair",
+  "event_window": {
+    "lead_max": 5,
+    "lag_max": 3,
+    "reference_period": -1
+  },
+  "n_obs": 19396,
+  "n_pairs": 2120,
+  "n_investigators": 5248,
+  "n_terms": 6,
+  "pretrend_wald": {
+    "cancelled_leads_zero": {
+      "n_terms": 2,
+      "statistic": 7.529848207898569,
+      "df": 2,
+      "pvalue": 0.023169370632305064
+    },
+    "reinstated_leads_zero": {
+      "n_terms": 2,
+      "statistic": 3.02409324031548,
+      "df": 2,
+      "pvalue": 0.22045832148771294
+    }
+  },
+  "table_out": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_38_event_study_table.csv"
+}

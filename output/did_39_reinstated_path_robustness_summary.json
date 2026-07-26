@@ -1,0 +1,37 @@
+{
+  "wald_path_comparisons": {
+    "cancel_vs_rein_cancel_path": {
+      "term1": "cancel_post",
+      "term2": "rein_cancel_post",
+      "difference": -1.2721934802465757,
+      "statistic": 5.405465396826012,
+      "pvalue": 0.02007379560851541,
+      "df": 1
+    },
+    "cancel_vs_rein_freeze_path": {
+      "term1": "cancel_post",
+      "term2": "rein_freeze_post",
+      "difference": -1.1430458757011555,
+      "statistic": 4.885802304690453,
+      "pvalue": 0.027078446774543408,
+      "df": 1
+    },
+    "rein_cancel_path_vs_rein_freeze_path": {
+      "term1": "rein_cancel_post",
+      "term2": "rein_freeze_post",
+      "difference": 0.12914760454542015,
+      "statistic": 0.06411974705855562,
+      "pvalue": 0.8000991603013374,
+      "df": 1
+    }
+  },
+  "fe_unit": "pair",
+  "sample_counts": {
+    "pairs_total_observable": 2171,
+    "pairs_cancelled": 491,
+    "pairs_rein_cancel_then_reinstated": 856,
+    "pairs_rein_freeze_only_unfrozen": 773,
+    "pairs_used_spec": 2120
+  },
+  "table_out": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_39_reinstated_path_robustness_table.csv"
+}

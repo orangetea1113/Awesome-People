@@ -1,0 +1,16 @@
+{
+  "formula": "z = (beta_cancelled - beta_reinstated) / sqrt(se_cancelled^2 + se_reinstated^2)",
+  "cancelled_only": {
+    "beta": -1.1391578562510485,
+    "se": 0.5269495505776218
+  },
+  "reinstated_only": {
+    "beta": 0.2176550429640354,
+    "se": 0.3770962281299883
+  },
+  "difference": -1.3568128992150839,
+  "se_difference": 0.6479794704493513,
+  "z_stat": -2.093913404809231,
+  "pvalue_two_sided": 0.036267694934666306,
+  "input_table": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_31_main_effects_table.csv"
+}

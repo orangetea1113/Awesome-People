@@ -1,0 +1,30 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local caches and checkpoints
+cache/
+checkpoints/
+*.tmp
+
+# Generated and private project data
+input/*
+!input/README.md
+output/*
+!output/README.md
+backups/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

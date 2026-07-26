@@ -1,0 +1,36 @@
+{
+  "updated_at": "2026-07-25 13:07:38",
+  "input_csv": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_publications_enriched_master.csv",
+  "rows": 1293966,
+  "unique_papers": 1067918,
+  "coverage": {
+    "category_for": {
+      "unique_papers": 1043667,
+      "pct": 97.73
+    },
+    "category_for_4digit": {
+      "unique_papers": 1002453,
+      "pct": 93.87
+    },
+    "published_status": {
+      "unique_papers": 1067918,
+      "pct": 100.0
+    },
+    "is_preprint": {
+      "unique_papers": 1067918,
+      "pct": 100.0
+    },
+    "abstract": {
+      "unique_papers": 903421,
+      "pct": 84.6
+    }
+  },
+  "published_status_counts": {
+    "published_or_formal_venue": 1190695,
+    "preprint": 103271
+  },
+  "is_preprint_counts": {
+    "0": 1190695,
+    "1": 103271
+  }
+}

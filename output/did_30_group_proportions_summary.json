@@ -1,0 +1,12 @@
+{
+  "mapping_notes": {
+    "cancelled": "cancel_type_strict == cancelled_permanent_strict",
+    "reinstated": "cancel_type_strict == cancelled_reinstated_strict OR (cancel_type_strict == ambiguous_or_other and detailed_status in [Unfrozen (confirmed), Renewed after delay, Unfrozen])",
+    "still_frozen": "detailed_status == frozen",
+    "other_unknown": "anything not captured by the three groups above"
+  },
+  "raw_total": 7302,
+  "matched_pairs_total": 2171,
+  "matched_pairs_source": "observable_flag == 1 in did_panel_long_schemeA_keepTreatedCleanPair.csv",
+  "table_out": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_30_group_proportions.csv"
+}

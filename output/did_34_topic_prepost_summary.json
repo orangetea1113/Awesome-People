@@ -1,0 +1,40 @@
+{
+  "design": {
+    "pre_window_k": [
+      -3,
+      -2
+    ],
+    "post_window_k": "k >= 0",
+    "topic_level": "4-digit Dimensions",
+    "main_group": "Cancelled pairs only"
+  },
+  "sample": {
+    "n_pairs": 484,
+    "n_investigators": 1086,
+    "n_researchers_with_metrics": 1086
+  },
+  "means_by_treated": [
+    {
+      "treated": 0,
+      "n_topics_pre": 6.362068965517241,
+      "n_topics_post": 2.0632183908045976,
+      "delta_n_topics": -4.2988505747126435,
+      "sdi_pre": 0.6552826224034883,
+      "sdi_post": 0.5954998820224467,
+      "delta_sdi": -0.06930827753140417,
+      "overlap_prop_former": 0.2058197300192374
+    },
+    {
+      "treated": 1,
+      "n_topics_pre": 5.904255319148936,
+      "n_topics_post": 1.8900709219858156,
+      "delta_n_topics": -4.01418439716312,
+      "sdi_pre": 0.638380699132826,
+      "sdi_post": 0.5622448467335306,
+      "delta_sdi": -0.0917551464320706,
+      "overlap_prop_former": 0.1822578193296734
+    }
+  ],
+  "panel_out": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_34_topic_prepost_panel.csv",
+  "effects_out": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_34_topic_prepost_effects.csv"
+}

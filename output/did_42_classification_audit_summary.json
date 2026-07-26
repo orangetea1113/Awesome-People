@@ -1,0 +1,122 @@
+{
+  "definition_version": "v3_refined_ambiguous_subset_2026-07-25",
+  "raw_counts": {
+    "n_grants_total": 7302,
+    "n_ambiguous_or_other": 2119,
+    "n_ambiguous_frozen": 16,
+    "n_ambiguous_not_frozen": 2103
+  },
+  "matched_pair_counts_v3_default": {
+    "n_pairs_total": 5577,
+    "n_pairs_cancelled": 1768,
+    "n_pairs_reinstated": 3705,
+    "n_pairs_still_frozen": 16
+  },
+  "sensitivity_main_effects": {
+    "v3_default": {
+      "pair_fe": {
+        "fe_unit": "pair",
+        "n_obs": 19396,
+        "n_pairs": 2120,
+        "pairs_cancelled": 491,
+        "pairs_reinstated": 1629,
+        "cancel_post": {
+          "beta": -1.024308243778288,
+          "se": 0.43578694291428344,
+          "pval": 0.018840471771863543
+        },
+        "reinstated_post": {
+          "beta": 0.1716386073141611,
+          "se": 0.35643804561779646,
+          "pval": 0.6301836164015833
+        },
+        "wald_cancel_vs_reinstated": {
+          "term1": "cancel_post",
+          "term2": "reinstated_post",
+          "difference": -1.1959468510924491,
+          "statistic": 6.57241728559104,
+          "pvalue": 0.010357118553582456,
+          "df": 1
+        }
+      },
+      "investigator_fe": {
+        "fe_unit": "investigator",
+        "n_obs": 19396,
+        "n_pairs": 2120,
+        "pairs_cancelled": 491,
+        "pairs_reinstated": 1629,
+        "cancel_post": {
+          "beta": -0.9268872248438693,
+          "se": 0.22276575350520433,
+          "pval": 3.29776873846388e-05
+        },
+        "reinstated_post": {
+          "beta": -0.4558033905896164,
+          "se": 0.16558974762382023,
+          "pval": 0.005962688995372778
+        },
+        "wald_cancel_vs_reinstated": {
+          "term1": "cancel_post",
+          "term2": "reinstated_post",
+          "difference": -0.47108383425425293,
+          "statistic": 3.7309594100374204,
+          "pvalue": 0.053412705725988885,
+          "df": 1
+        }
+      }
+    },
+    "exclude_ambiguous_from_reinstated": {
+      "pair_fe": {
+        "fe_unit": "pair",
+        "n_obs": 11986,
+        "n_pairs": 1347,
+        "pairs_cancelled": 491,
+        "pairs_reinstated": 856,
+        "cancel_post": {
+          "beta": -0.8119959295040701,
+          "se": 0.4520120614603803,
+          "pval": 0.07265456930586556
+        },
+        "reinstated_post": {
+          "beta": 0.4597900731561306,
+          "se": 0.4950656396922489,
+          "pval": 0.3531874211979513
+        },
+        "wald_cancel_vs_reinstated": {
+          "term1": "cancel_post",
+          "term2": "reinstated_post",
+          "difference": -1.2717860026602006,
+          "statistic": 5.400556565659646,
+          "pvalue": 0.020130331138683233,
+          "df": 1
+        }
+      },
+      "investigator_fe": {
+        "fe_unit": "investigator",
+        "n_obs": 11986,
+        "n_pairs": 1347,
+        "pairs_cancelled": 491,
+        "pairs_reinstated": 856,
+        "cancel_post": {
+          "beta": -0.7379366332340849,
+          "se": 0.227821254141226,
+          "pval": 0.001228332987361691
+        },
+        "reinstated_post": {
+          "beta": -0.6903966161318783,
+          "se": 0.22955000931687458,
+          "pval": 0.002681975276455084
+        },
+        "wald_cancel_vs_reinstated": {
+          "term1": "cancel_post",
+          "term2": "reinstated_post",
+          "difference": -0.047540017102206567,
+          "statistic": 0.027800125473670053,
+          "pvalue": 0.8675795908523588,
+          "df": 1
+        }
+      }
+    }
+  },
+  "table_out": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_42_classification_audit_table.csv"
+}

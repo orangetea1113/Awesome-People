@@ -1,0 +1,15 @@
+{
+  "anchor_rows": 14089,
+  "pubs_rows": 1293966,
+  "inv_pub_merge_rows": 1473727,
+  "panel_rows_all": 70445,
+  "panel_rows_observable": 55831,
+  "k_low": -3,
+  "k_high": 1,
+  "today": "2026-07-25",
+  "investigators_in_panel": 14089,
+  "treated_investigators": 8279,
+  "control_investigators": 5810,
+  "mean_pub_count": 7.386362415145707,
+  "out_path": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_panel_long.csv"
+}

@@ -1,0 +1,14 @@
+{
+  "freeze_length_unit": "weeks",
+  "sample_counts": {
+    "pairs_reinstated_total": 1673,
+    "pairs_reinstated_with_nonnull_weeks": 1090,
+    "n_obs_model": 12840
+  },
+  "freeze_length_weeks_stats_treated": {
+    "mean": 23.32640298871112,
+    "median": 24.142857142857142,
+    "p75": 33.714285714285715
+  },
+  "table_out": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_32_reinstated_freeze_length_weeks_table.csv"
+}

@@ -1,0 +1,23 @@
+{
+  "n_rows_panel": 19840,
+  "n_pairs": 2171,
+  "n_investigators": 5363,
+  "fe_unit": "pair",
+  "model_spec": "pub_count ~ treat_post + mod_post + treat_post_x_mod (+ mod under pair FE) | FE, cluster by pair_id",
+  "moderators_estimated": [
+    "is_r1",
+    "usnews_top20",
+    "usnews_top50",
+    "usnews_ranked_any",
+    "junior"
+  ],
+  "missing_demographic_fields": [
+    "gender",
+    "sex",
+    "race",
+    "ethnicity"
+  ],
+  "demographic_note": "Race/gender heterogeneity not estimated because no corresponding fields were found in did_pi_characteristics.csv.",
+  "errors": {},
+  "table_out": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_35_heterogeneity_extension_table.csv"
+}

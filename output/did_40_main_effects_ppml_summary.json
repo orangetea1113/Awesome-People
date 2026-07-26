@@ -1,0 +1,18 @@
+{
+  "wald_cancel_vs_reinstated": {
+    "term1": "cancel_post",
+    "term2": "reinstated_post",
+    "difference": -0.1818037583668352,
+    "statistic": 5.639578562069467,
+    "pvalue": 0.017559427446985132,
+    "df": 1
+  },
+  "fe_unit": "pair",
+  "sample_counts": {
+    "pairs_cancelled": 491,
+    "pairs_reinstated": 1673,
+    "pairs_used_main_spec": 2164,
+    "n_obs": 19792
+  },
+  "table_out": "C:\\Users\\zikan\\Desktop\\Cancel_Grant Project\\project\\Dimensions\\output\\did_40_main_effects_ppml_table.csv"
+}
